@@ -52,8 +52,8 @@ export default function ContactPage() {
     // Simulate API call
     console.log('Form submitted:', data);
     toast({
-      title: 'Message Sent Successfully',
-      description: "We've received your inquiry and will respond within 24 business hours.",
+      title: "We've Got Your Message",
+      description: "Thanks for reaching out. A member of our team will be in touch within 24 business hours.",
       duration: 5000,
     });
     form.reset();
@@ -63,9 +63,9 @@ export default function ContactPage() {
     <div className="w-full">
       <section className="py-24 bg-card border-b border-border">
         <div className="container mx-auto px-4 max-w-4xl text-center">
-          <h1 className="text-4xl md:text-5xl font-bold tracking-tight mb-6">Let's Launch Your Career</h1>
+          <h1 className="text-4xl md:text-5xl font-bold tracking-tight mb-6">Let's Get You Hired.</h1>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            Ready to take the next step? Fill out the form below and we'll get back to you to discuss how we can help.
+            Tell us where you want to go. We'll build the documents that get you there. Fill out the form and expect a response within 24 business hours.
           </p>
         </div>
       </section>
@@ -98,7 +98,7 @@ export default function ContactPage() {
               <div>
                 <h3 className="text-2xl font-bold mb-6">Contact Information</h3>
                 <p className="text-muted-foreground mb-8">
-                  Have questions before getting started? Reach out to us directly using the details below.
+                  Not sure which service is right for you? We're happy to help you figure it out. Reach out and we'll recommend the best package for your goals and timeline.
                 </p>
               </div>
 
@@ -119,7 +119,7 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <h4 className="font-semibold text-foreground mb-1">Business Hours</h4>
-                    <p className="text-muted-foreground text-sm">Mon–Fri, 9:00 AM – 6:00 PM EST<br />Response time: 24 business hours</p>
+                    <p className="text-muted-foreground text-sm">Monday–Friday, 9:00 AM – 6:00 PM EST<br />We respond to every inquiry within 24 business hours.</p>
                   </div>
                 </div>
 
@@ -129,7 +129,7 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <h4 className="font-semibold text-foreground mb-1">Location</h4>
-                    <p className="text-muted-foreground text-sm">Serving clients worldwide remotely.</p>
+                    <p className="text-muted-foreground text-sm">Fully remote. Serving job seekers worldwide — wherever you are, we can help.</p>
                   </div>
                 </div>
               </div>
@@ -149,7 +149,7 @@ export default function ContactPage() {
                             <FormItem>
                               <FormLabel>Full Name</FormLabel>
                               <FormControl>
-                                <Input placeholder="John Doe" className="bg-background" {...field} />
+                                <Input placeholder="Your full name" className="bg-background" {...field} />
                               </FormControl>
                               <FormMessage />
                             </FormItem>
@@ -162,7 +162,7 @@ export default function ContactPage() {
                             <FormItem>
                               <FormLabel>Email Address</FormLabel>
                               <FormControl>
-                                <Input type="email" placeholder="john@example.com" className="bg-background" {...field} />
+                                <Input type="email" placeholder="you@example.com" className="bg-background" {...field} />
                               </FormControl>
                               <FormMessage />
                             </FormItem>
@@ -218,7 +218,7 @@ export default function ContactPage() {
                             <FormLabel>Your Message</FormLabel>
                             <FormControl>
                               <Textarea 
-                                placeholder="Tell us about your career goals and timeline..." 
+                                placeholder="Tell us about your current situation, target roles, and what you're hoping to achieve. The more detail you share, the better we can help." 
                                 className="min-h-[150px] bg-background" 
                                 {...field} 
                               />
@@ -229,7 +229,7 @@ export default function ContactPage() {
                       />
 
                       <Button type="submit" size="lg" className="w-full md:w-auto mt-4 hover-elevate">
-                        Send Message <Send className="w-4 h-4 ml-2" />
+                        Send My Request <Send className="w-4 h-4 ml-2" />
                       </Button>
                     </form>
                   </Form>

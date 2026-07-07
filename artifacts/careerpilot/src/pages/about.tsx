@@ -13,9 +13,9 @@ export default function AboutPage() {
             <Target className="w-4 h-4 text-primary" />
             <span>About Us</span>
           </div>
-          <h1 className="text-4xl md:text-6xl font-bold tracking-tight mb-6">Elevating Careers.</h1>
+          <h1 className="text-4xl md:text-6xl font-bold tracking-tight mb-6">We're in Your Corner.</h1>
           <p className="text-xl text-muted-foreground leading-relaxed">
-            We are a team of career experts, hiring managers, and technologists dedicated to helping you navigate the modern job market.
+            CareerPilot exists for one reason: to make sure your talent is never overlooked because of a poorly written resume. We're a team of career professionals and technologists who've seen the hiring process from both sides — and built the service we wish had existed.
           </p>
         </div>
       </section>
@@ -24,9 +24,9 @@ export default function AboutPage() {
       <section className="py-24">
         <div className="container mx-auto px-4 max-w-4xl">
           <div className="text-center mb-16">
-            <h2 className="text-3xl font-bold mb-6">Our Mission</h2>
+            <h2 className="text-3xl font-bold mb-6">A Mission Worth Showing Up For</h2>
             <p className="text-xl text-muted-foreground leading-relaxed">
-              At CareerPilot, our mission is simple: to make career success accessible to everyone. We believe that every job seeker deserves a professional, polished presence that accurately represents their skills and potential.
+              Career success shouldn't be reserved for people who can afford a career coach or happen to know the right person. At CareerPilot, we make high-quality, professionally crafted career documents accessible to every job seeker — regardless of background, budget, or experience level. If you have the skills, we'll make sure the world sees them.
             </p>
           </div>
         </div>
@@ -37,12 +37,12 @@ export default function AboutPage() {
         <div className="container mx-auto px-4 max-w-4xl">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 className="text-3xl font-bold mb-6">What We Do</h2>
+              <h2 className="text-3xl font-bold mb-6">What We Actually Do</h2>
               <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-                We specialize in creating ATS-friendly resumes, compelling cover letters, and optimized LinkedIn profiles that help students, graduates, and professionals stand out in today's competitive job market.
+                We write ATS-optimized resumes, compelling cover letters, and high-converting LinkedIn profiles for job seekers who are serious about their next move. Every document is built from scratch — no templates, no shortcuts, no generic output.
               </p>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                Our expert team combines industry knowledge with AI-powered insights to deliver personalized career documents that get results.
+                Our team combines deep hiring industry knowledge with AI-powered keyword research to create documents that pass the filters, impress the recruiters, and land you in the interview room.
               </p>
             </div>
             <div className="relative">
@@ -64,16 +64,16 @@ export default function AboutPage() {
       <section className="py-24">
         <div className="container mx-auto px-4 max-w-6xl">
           <div className="text-center mb-16">
-            <h2 className="text-3xl font-bold mb-4">Our Values</h2>
-            <p className="text-muted-foreground text-lg">The principles that guide everything we do.</p>
+            <h2 className="text-3xl font-bold mb-4">What We Stand For</h2>
+            <p className="text-muted-foreground text-lg">The principles that shape every document we write and every client we serve.</p>
           </div>
           
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              { icon: Shield, title: "Integrity", desc: "We deliver honest, ethical, and transparent career advice." },
-              { icon: Award, title: "Excellence", desc: "Every document we produce meets the highest professional standards." },
-              { icon: Users, title: "Empowerment", desc: "We equip job seekers with tools and confidence to succeed." },
-              { icon: Lightbulb, title: "Innovation", desc: "We stay ahead of hiring trends so you always have an edge." }
+              { icon: Shield, title: "Integrity", desc: "We give honest assessments, not flattery. If your resume needs a complete rewrite, we'll tell you — and then we'll do it right." },
+              { icon: Award, title: "Excellence", desc: "We don't ship documents we wouldn't be proud to submit ourselves. Every deliverable meets a high professional bar." },
+              { icon: Users, title: "Empowerment", desc: "We don't just hand you a resume — we help you understand what makes it work, so you can own your story in every interview." },
+              { icon: Lightbulb, title: "Innovation", desc: "Hiring is changing fast. We track ATS updates, recruiter preferences, and industry shifts so your documents are always ahead of the curve." }
             ].map((val, i) => (
               <Card key={i} className="bg-card border-border hover:border-primary/50 transition-colors">
                 <CardContent className="p-8">
@@ -91,12 +91,12 @@ export default function AboutPage() {
       <section className="py-24 bg-secondary/30">
         <div className="container mx-auto px-4 max-w-5xl">
           <div className="mb-24">
-            <h2 className="text-3xl font-bold mb-8 text-center">What Sets Us Apart</h2>
+            <h2 className="text-3xl font-bold mb-8 text-center">Why CareerPilot Outperforms the Alternatives</h2>
             <div className="space-y-12">
               {[
-                { title: "Human Expertise + AI Power", desc: "We combine career professional expertise with cutting-edge AI to create documents that are both human and algorithmically optimized." },
-                { title: "Results-Driven Approach", desc: "We focus on outcomes: more callbacks, more interviews, more offers. Everything is built to generate momentum." },
-                { title: "Personalized Service", desc: "No templates, no cookie-cutters — everything is built around your unique story and specific target roles." }
+                { title: "Human Expertise Meets AI Precision", desc: "Generic AI tools produce generic resumes. We use AI for deep keyword research and ATS analysis, then layer real human writing and strategy on top — so your documents read like they were crafted by someone who actually knows your industry." },
+                { title: "We Measure Success by Your Outcomes", desc: "We don't consider the job done when we hand over a file. We measure success by whether you're getting callbacks. That's why we build every document with a relentless focus on what moves the needle." },
+                { title: "Truly Bespoke — Not Template-Driven", desc: "Every document starts from a blank page with your background and target roles in mind. We've never sent two clients the same resume, and we never will." }
               ].map((diff, i) => (
                 <div key={i} className="flex flex-col md:flex-row gap-6 items-start">
                   <div className="w-12 h-12 shrink-0 rounded-full bg-primary/10 flex items-center justify-center text-xl font-bold text-primary">
@@ -112,12 +112,12 @@ export default function AboutPage() {
           </div>
 
           <Card className="bg-primary/5 border-primary/20 text-center p-12">
-            <h2 className="text-3xl font-bold mb-6">Our Promise to You</h2>
+            <h2 className="text-3xl font-bold mb-6">Our Promise to Every Client</h2>
             <p className="text-xl leading-relaxed font-medium mb-8">
-              "We don't just write resumes — we craft career stories. Every document is tailored, every word is intentional, and every client gets our full attention. Your success is our success."
+              "We don't write resumes — we build the case for why you're the right hire. Every word is intentional, every bullet is strategic, and every document is reviewed until it's something we'd stake our reputation on. Because we are."
             </p>
             <p className="text-muted-foreground">
-              CareerPilot is committed to your long-term career growth. Whether you're just starting out or making a senior-level pivot, we're with you every step of the way.
+              Whether you're a recent graduate entering your first role, a mid-career professional pivoting industries, or a senior leader stepping into your next chapter — CareerPilot is with you from the first draft to the final offer.
             </p>
           </Card>
         </div>

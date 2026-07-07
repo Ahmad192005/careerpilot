@@ -16,7 +16,7 @@ export function Footer() {
               <span className="text-xl font-bold tracking-tight">CareerPilot</span>
             </Link>
             <p className="text-muted-foreground text-sm leading-relaxed mb-6">
-              Your co-pilot for career success — precise, confident, and built for people who take their future seriously.
+              ATS-optimized resumes, cover letters, and LinkedIn profiles crafted by career professionals. Built to get you more interviews — guaranteed.
             </p>
             <div className="flex gap-4">
               <a href="#" className="text-muted-foreground hover:text-primary transition-colors">
