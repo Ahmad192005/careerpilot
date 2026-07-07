@@ -23,10 +23,7 @@ import {
 } from '@/components/ui/select';
 import { Mail, Clock, Globe, Send, CheckCircle2, AlertCircle } from 'lucide-react';
 
-// ─── Formspree endpoint ────────────────────────────────────────────────────────
-// Replace with your actual Formspree endpoint, e.g. "https://formspree.io/f/xabcdefg"
-const FORMSPREE_ENDPOINT = 'PASTE YOUR FORMSPREE ENDPOINT HERE';
-// ──────────────────────────────────────────────────────────────────────────────
+const FORMSPREE_ENDPOINT = 'https://formspree.io/f/xvzjnkwb';
 
 const contactFormSchema = z.object({
   fullName: z.string().min(2, 'Name must be at least 2 characters'),
@@ -103,7 +100,7 @@ export default function ContactPage() {
         <div className="container mx-auto px-4 max-w-6xl">
           <div className="grid md:grid-cols-5 gap-12 items-start">
 
-            {/* ── Left column: contact info ── */}
+            {/* ── Left: contact info ── */}
             <div className="md:col-span-2 space-y-8">
               <div>
                 <h2 className="text-2xl font-bold mb-4">Contact Information</h2>
@@ -113,7 +110,6 @@ export default function ContactPage() {
               </div>
 
               <div className="space-y-6">
-                {/* Email */}
                 <div className="flex items-start gap-4">
                   <div className="w-11 h-11 rounded-full bg-primary/10 flex items-center justify-center shrink-0 border border-primary/20">
                     <Mail className="w-5 h-5 text-primary" />
@@ -130,7 +126,6 @@ export default function ContactPage() {
                   </div>
                 </div>
 
-                {/* Response time */}
                 <div className="flex items-start gap-4">
                   <div className="w-11 h-11 rounded-full bg-primary/10 flex items-center justify-center shrink-0 border border-primary/20">
                     <Clock className="w-5 h-5 text-primary" />
@@ -142,7 +137,6 @@ export default function ContactPage() {
                   </div>
                 </div>
 
-                {/* Global */}
                 <div className="flex items-start gap-4">
                   <div className="w-11 h-11 rounded-full bg-primary/10 flex items-center justify-center shrink-0 border border-primary/20">
                     <Globe className="w-5 h-5 text-primary" />
@@ -154,7 +148,6 @@ export default function ContactPage() {
                 </div>
               </div>
 
-              {/* Reassurance card */}
               <Card className="bg-primary/5 border-primary/20">
                 <CardContent className="p-6">
                   <p className="text-sm text-foreground leading-relaxed">
@@ -164,7 +157,7 @@ export default function ContactPage() {
               </Card>
             </div>
 
-            {/* ── Right column: form ── */}
+            {/* ── Right: form ── */}
             <div className="md:col-span-3" id="contact-form">
               <Card className="bg-card border-border shadow-lg">
                 <CardContent className="p-8">
@@ -181,13 +174,6 @@ export default function ContactPage() {
                           Thank you! Your message has been sent successfully. We'll get back to you within 24 hours.
                         </p>
                       </div>
-                      <Button
-                        variant="outline"
-                        className="border-border hover:bg-secondary"
-                        onClick={() => setSubmitStatus('idle')}
-                      >
-                        Send Another Message
-                      </Button>
                     </div>
                   ) : (
                     <Form {...form}>
@@ -250,11 +236,11 @@ export default function ContactPage() {
                                   </SelectTrigger>
                                 </FormControl>
                                 <SelectContent>
-                                  <SelectItem value="resume">Resume Writing</SelectItem>
-                                  <SelectItem value="cover-letter">Cover Letter</SelectItem>
-                                  <SelectItem value="linkedin">LinkedIn Optimization</SelectItem>
-                                  <SelectItem value="package">Career Launch Package</SelectItem>
-                                  <SelectItem value="other">Other / Not Sure Yet</SelectItem>
+                                  <SelectItem value="Resume Writing">Resume Writing</SelectItem>
+                                  <SelectItem value="Cover Letter">Cover Letter</SelectItem>
+                                  <SelectItem value="LinkedIn Optimization">LinkedIn Optimization</SelectItem>
+                                  <SelectItem value="Career Launch Package">Career Launch Package</SelectItem>
+                                  <SelectItem value="Other / Not Sure Yet">Other / Not Sure Yet</SelectItem>
                                 </SelectContent>
                               </Select>
                               <FormMessage />
