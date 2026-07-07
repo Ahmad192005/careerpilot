@@ -13,7 +13,7 @@ export default function PricingPage() {
           <div className="text-center max-w-3xl mx-auto mb-20">
             <h1 className="text-4xl md:text-6xl font-bold tracking-tight mb-6">Simple, Transparent Pricing</h1>
             <p className="text-xl text-muted-foreground">
-              Pricing announced soon. Contact us for a custom quote tailored to your specific career needs.
+              Invest in your career with our affordable, high-impact services tailored to your specific needs.
             </p>
           </div>
 
@@ -26,7 +26,8 @@ export default function PricingPage() {
               </CardHeader>
               <CardContent className="flex-1">
                 <div className="mb-8">
-                  <span className="text-3xl font-bold text-muted-foreground">Contact for Pricing</span>
+                  <p className="text-sm text-muted-foreground font-medium mb-1">Starting from</p>
+                  <span className="text-5xl font-extrabold text-foreground">$29</span>
                 </div>
                 <ul className="space-y-4">
                   {[
@@ -53,9 +54,9 @@ export default function PricingPage() {
             </Card>
 
             {/* Tier 2 */}
-            <Card className="flex flex-col bg-card border-primary relative shadow-lg shadow-primary/10 transform md:-translate-y-4">
-              <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-primary text-primary-foreground text-sm font-bold px-4 py-1 rounded-full">
-                Recommended
+            <Card className="flex flex-col bg-card border-primary relative shadow-[0_0_40px_-10px_rgba(59,130,246,0.3)] transform md:-translate-y-4">
+              <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-primary text-primary-foreground text-sm font-bold px-4 py-1 rounded-full shadow-md">
+                Most Popular
               </div>
               <CardHeader>
                 <CardTitle className="text-2xl text-primary">Professional Plus</CardTitle>
@@ -63,7 +64,8 @@ export default function PricingPage() {
               </CardHeader>
               <CardContent className="flex-1">
                 <div className="mb-8">
-                  <span className="text-3xl font-bold text-foreground">Contact for Pricing</span>
+                  <p className="text-sm text-primary/80 font-medium mb-1">Starting from</p>
+                  <span className="text-5xl font-extrabold text-foreground">$59</span>
                 </div>
                 <ul className="space-y-4">
                   {[
@@ -83,7 +85,7 @@ export default function PricingPage() {
               </CardContent>
               <CardFooter>
                 <Link href="/contact" className="w-full">
-                  <Button className="w-full hover-elevate">
+                  <Button className="w-full hover-elevate shadow-lg shadow-primary/25">
                     Get a Quote
                   </Button>
                 </Link>
@@ -98,7 +100,8 @@ export default function PricingPage() {
               </CardHeader>
               <CardContent className="flex-1">
                 <div className="mb-8">
-                  <span className="text-3xl font-bold text-muted-foreground">Contact for Pricing</span>
+                  <p className="text-sm text-muted-foreground font-medium mb-1">Starting from</p>
+                  <span className="text-5xl font-extrabold text-foreground">$99</span>
                 </div>
                 <ul className="space-y-4">
                   {[

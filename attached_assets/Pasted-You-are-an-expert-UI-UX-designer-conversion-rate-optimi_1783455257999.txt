@@ -1,0 +1,334 @@
+You are an expert UI/UX designer, conversion rate optimization expert, and senior frontend developer.
+
+Redesign and improve my CareerPilot website while keeping the existing dark modern aesthetic, color palette, typography, and overall premium SaaS feel.
+
+Do NOT rebuild the website from scratch.
+Instead, improve the existing website.
+
+The goal is to maximize trust, professionalism, and conversion rates.
+
+1. HERO SECTION
+
+Reduce the hero section height by approximately 25%.
+
+Users should begin seeing the next section without scrolling.
+
+Replace the headline
+
+"Land More Interviews. Faster."
+
+with
+
+Stop Getting Rejected.
+
+Get More Interviews.
+
+Use the second line in the blue accent color.
+
+Replace the subheading with:
+
+CareerPilot helps job seekers land more interviews through ATS-optimized resumes, personalized cover letters, and LinkedIn optimization crafted by career experts and enhanced with AI.
+
+Above the headline add a badge that says
+
+✓ ATS-Friendly
+✓ Human Reviewed
+✓ Fast Turnaround
+
+Keep the two buttons but rename them
+
+Primary Button:
+Get My Resume
+
+Secondary Button:
+View Services
+
+Add a subtle glow animation to the primary button.
+
+2. TRUST SECTION
+
+Immediately below the hero add a horizontal trust section.
+
+Include four premium cards.
+
+ATS Optimized
+
+Designed to pass applicant tracking systems.
+
+Human Reviewed
+
+Every resume is reviewed for quality and readability.
+
+Unlimited Revisions
+
+We work until you're satisfied.
+
+Fast Delivery
+
+Receive your documents within days.
+
+Add subtle hover animations.
+
+3. BEFORE & AFTER SECTION (NEW)
+
+Insert an entirely new section after the services.
+
+Title
+
+See the Difference
+
+Subtitle
+
+A professionally rewritten resume can completely transform your first impression.
+
+Create two side-by-side resume preview cards.
+
+Left
+
+Before
+
+Poor formatting
+
+Weak bullet points
+
+No ATS optimization
+
+Generic summary
+
+Right
+
+After
+
+Modern design
+
+Powerful achievement bullets
+
+ATS optimized
+
+Professional branding
+
+Blur personal information.
+
+Add a CTA button underneath:
+
+View Sample Resume
+
+4. SERVICES SECTION
+
+Keep the current cards.
+
+Improve the descriptions so they focus on outcomes instead of features.
+
+Instead of saying
+
+ATS-Friendly Resume
+
+say
+
+ATS-Friendly Resume
+
+Increase your chances of getting interviews with professionally optimized resumes built for recruiters and ATS software.
+
+Do similar improvements for every service.
+
+Add slightly stronger hover effects.
+
+5. PROCESS SECTION
+
+Keep the existing 3-step layout.
+
+Add connecting animated lines between each step.
+
+Use small checkmark icons.
+
+6. TESTIMONIALS
+
+Remove the fake names.
+
+Instead replace the section with
+
+Client Success Stories Coming Soon
+
+We're currently helping our first clients land interviews.
+
+Your success story could be featured here next.
+
+Add a CTA button
+
+Become Our Next Success Story
+
+7. ABOUT FOUNDER SECTION (NEW)
+
+Insert a new section before FAQ.
+
+Title
+
+Meet the Founder
+
+Content
+
+CareerPilot was created with one mission:
+
+To help talented professionals stop getting ignored by applicant tracking systems and start getting interviews.
+
+We combine AI-powered optimization with human expertise to create resumes, cover letters, and LinkedIn profiles that represent candidates at their very best.
+
+Because every career deserves an opportunity.
+
+Include a modern circular avatar placeholder with initials "AH".
+
+Use a premium card layout.
+
+8. PRICING
+
+Keep the three pricing cards.
+
+Instead of
+
+Contact for Pricing
+
+use
+
+Starting From
+
+Professional
+
+Starting from $29
+
+Professional Plus
+
+Starting from $59
+
+Career Launch
+
+Starting from $99
+
+Add a badge to the middle plan saying
+
+Most Popular
+
+Make the middle card stand out more.
+
+9. FAQ
+
+Keep the accordion.
+
+Add these new questions.
+
+Can you rewrite my existing resume?
+
+Do you work with fresh graduates?
+
+Do you guarantee interviews?
+
+Do you provide LinkedIn optimization?
+
+Can international clients order?
+
+How many revisions are included?
+
+10. CONTACT SECTION
+
+Keep the contact form.
+
+Add three quick contact buttons above it.
+
+Email
+
+WhatsApp
+
+Book Free Consultation
+
+Style them consistently.
+
+11. FOOTER
+
+Improve the footer.
+
+Include
+
+Privacy Policy
+
+Terms of Service
+
+Refund Policy
+
+Contact
+
+FAQ
+
+Add a copyright line.
+
+CareerPilot © 2026. All rights reserved.
+
+12. ANIMATIONS
+
+Add tasteful premium animations throughout.
+
+Fade-up on scroll
+
+Hover lift on cards
+
+Smooth button transitions
+
+Animated underline on navigation
+
+Smooth scrolling
+
+No flashy animations.
+
+13. BUTTONS
+
+Replace repetitive "Get Started" buttons with context-aware text.
+
+Examples
+
+Get My Resume
+
+Optimize My LinkedIn
+
+Request a Quote
+
+Book Consultation
+
+Launch My Career
+
+14. VISUAL IMPROVEMENTS
+
+Increase spacing consistency.
+
+Improve alignment.
+
+Improve typography hierarchy.
+
+Increase contrast where needed.
+
+Round corners consistently.
+
+Improve mobile responsiveness.
+
+Maintain the existing premium dark theme.
+
+15. REMOVE
+
+Remove
+
+"Made with Replit"
+
+branding.
+
+16. PERFORMANCE
+
+Optimize images.
+
+Improve loading speed.
+
+Maintain responsive layout.
+
+Keep Lighthouse performance high.
+
+17. FINAL GOAL
+
+The finished website should feel comparable to a modern SaaS website built by a professional agency worth $2,000–$5,000.
+
+It should prioritize trust, clarity, professionalism, and conversions while keeping the existing CareerPilot branding and dark premium aesthetic.

@@ -19,7 +19,11 @@ import {
   Briefcase, 
   Rocket,
   CheckCircle,
-  ArrowRight
+  ArrowRight,
+  Shield,
+  RefreshCw,
+  Check,
+  X
 } from 'lucide-react';
 
 export default function HomePage() {
@@ -39,7 +43,7 @@ export default function HomePage() {
   return (
     <div className="w-full">
       {/* Hero Section */}
-      <section className="relative min-h-[85vh] flex items-center justify-center overflow-hidden py-20">
+      <section className="relative min-h-[75vh] flex items-center justify-center overflow-hidden py-16">
         <div className="absolute inset-0 z-0">
           <div className="absolute inset-0 bg-[linear-gradient(to_right,#4f4f4f2e_1px,transparent_1px),linear-gradient(to_bottom,#4f4f4f2e_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)] opacity-20"></div>
           <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-4xl h-96 bg-primary/20 blur-[120px] rounded-full"></div>
@@ -52,23 +56,26 @@ export default function HomePage() {
             variants={stagger}
             className="space-y-8"
           >
-            <motion.div variants={fadeUp} className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary border border-border text-sm font-medium text-muted-foreground mb-4">
-              <SparklesIcon className="w-4 h-4 text-primary" />
-              <span>AI-Powered Career Services</span>
+            <motion.div variants={fadeUp} className="inline-flex flex-wrap justify-center items-center gap-3 mb-4">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-secondary/80 border border-border text-xs sm:text-sm font-medium text-foreground"><Check className="w-3.5 h-3.5 text-primary" /> ATS-Friendly</span>
+              <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-secondary/80 border border-border text-xs sm:text-sm font-medium text-foreground"><Check className="w-3.5 h-3.5 text-primary" /> Human Reviewed</span>
+              <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-secondary/80 border border-border text-xs sm:text-sm font-medium text-foreground"><Check className="w-3.5 h-3.5 text-primary" /> Fast Turnaround</span>
             </motion.div>
             
             <motion.h1 variants={fadeUp} className="text-5xl md:text-7xl font-extrabold tracking-tight text-foreground leading-[1.1]">
-              Land More Interviews. <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-blue-400">Faster.</span>
+              <span className="block text-white mb-2">Stop Getting Rejected.</span>
+              <span className="block text-[#3b9eff]">Get More Interviews.</span>
             </motion.h1>
             
             <motion.p variants={fadeUp} className="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-              CareerPilot is your AI-powered career co-pilot — crafting ATS-friendly resumes, compelling cover letters, and optimized LinkedIn profiles that get you noticed.
+              CareerPilot helps job seekers land more interviews through ATS-optimized resumes, personalized cover letters, and LinkedIn optimization crafted by career experts and enhanced with AI.
             </motion.p>
             
             <motion.div variants={fadeUp} className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
               <Link href="/services">
-                <Button size="lg" className="h-14 px-8 rounded-full text-lg w-full sm:w-auto hover-elevate">
-                  Get Started <ArrowRight className="ml-2 w-5 h-5" />
+                <Button size="lg" className="h-14 px-8 rounded-full text-lg w-full sm:w-auto shadow-[0_0_15px_rgba(59,130,246,0.5)] hover:shadow-[0_0_25px_rgba(59,130,246,0.8)] transition-shadow duration-300 animate-[pulse_2s_ease-in-out_infinite] relative group overflow-hidden">
+                  <span className="absolute inset-0 w-full h-full bg-white/20 opacity-0 group-hover:opacity-100 transition-opacity"></span>
+                  <span className="relative flex items-center">Get My Resume <ArrowRight className="ml-2 w-5 h-5" /></span>
                 </Button>
               </Link>
               <Link href="/services">
@@ -77,13 +84,31 @@ export default function HomePage() {
                 </Button>
               </Link>
             </motion.div>
-            
-            <motion.div variants={fadeUp} className="pt-12 flex items-center justify-center gap-8 text-muted-foreground/60 text-sm font-medium">
-              <div className="flex items-center gap-2"><CheckCircle className="w-4 h-4" /> No templates</div>
-              <div className="flex items-center gap-2"><CheckCircle className="w-4 h-4" /> ATS-Optimized</div>
-              <div className="flex items-center gap-2"><CheckCircle className="w-4 h-4" /> Fast Turnaround</div>
-            </motion.div>
           </motion.div>
+        </div>
+      </section>
+
+      {/* Trust Section */}
+      <section className="py-12 bg-card/10 border-t border-border">
+        <div className="container mx-auto px-4 max-w-7xl">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {[
+              { icon: Shield, title: "ATS Optimized", desc: "Designed to pass applicant tracking systems." },
+              { icon: CheckCircle, title: "Human Reviewed", desc: "Every resume is reviewed for quality and readability." },
+              { icon: RefreshCw, title: "Unlimited Revisions", desc: "We work until you're satisfied." },
+              { icon: Zap, title: "Fast Delivery", desc: "Receive your documents within days." }
+            ].map((item, i) => (
+              <Card key={i} className="bg-card border-border hover:border-primary/40 hover:-translate-y-1 transition-all duration-300">
+                <CardContent className="p-6 flex flex-col items-center text-center">
+                  <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-4 text-primary">
+                    <item.icon className="w-6 h-6" />
+                  </div>
+                  <h3 className="font-bold text-lg mb-2">{item.title}</h3>
+                  <p className="text-sm text-muted-foreground">{item.desc}</p>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
         </div>
       </section>
 
@@ -137,12 +162,12 @@ export default function HomePage() {
           
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {[
-              { icon: FileText, title: "ATS-Friendly Resume", desc: "Keyword-optimized, professionally formatted resumes designed to get you past the initial screen." },
-              { icon: FileText, title: "Cover Letter Writing", desc: "Compelling, tailored letters for every application that highlight your unique value proposition." },
-              { icon: Linkedin, title: "LinkedIn Optimization", desc: "Profile rewrite that attracts recruiters, improves your search ranking, and builds your brand." },
-              { icon: Rocket, title: "Career Launch Package", desc: "The complete bundle for serious job seekers. Resume, cover letter, LinkedIn, and coaching.", accent: true }
+              { icon: FileText, title: "ATS-Friendly Resume", desc: "Increase your chances of getting interviews with professionally optimized resumes built for recruiters and ATS software.", btn: "Get My Resume" },
+              { icon: FileText, title: "Cover Letter Writing", desc: "Make a compelling first impression with personalized cover letters that speak directly to what employers are looking for.", btn: "Write My Cover Letter" },
+              { icon: Linkedin, title: "LinkedIn Optimization", desc: "Get discovered by recruiters with a fully optimized LinkedIn profile that builds credibility and drives inbound opportunities.", btn: "Optimize My LinkedIn" },
+              { icon: Rocket, title: "Career Launch Package", desc: "Everything you need to land your next role — resume, cover letter, LinkedIn, and expert guidance in one complete package.", btn: "Launch My Career", accent: true }
             ].map((service, i) => (
-              <Card key={i} className={`relative overflow-hidden group ${service.accent ? 'border-primary/50 shadow-[0_0_30px_-10px_rgba(59,130,246,0.3)]' : 'border-border'}`}>
+              <Card key={i} className={`relative overflow-hidden group hover:border-primary/60 hover:shadow-[0_0_30px_-10px_rgba(59,130,246,0.4)] transition-all duration-300 ${service.accent ? 'border-primary/50 shadow-[0_0_30px_-10px_rgba(59,130,246,0.3)]' : 'border-border'}`}>
                 {service.accent && (
                   <div className="absolute top-0 right-0 bg-primary text-primary-foreground text-xs font-bold px-3 py-1 rounded-bl-lg z-10">
                     Most Popular
@@ -156,11 +181,126 @@ export default function HomePage() {
                   <h3 className="text-2xl font-bold mb-3">{service.title}</h3>
                   <p className="text-muted-foreground mb-8 flex-1 text-lg">{service.desc}</p>
                   <Link href="/services" className="text-primary font-medium flex items-center group/link mt-auto w-max">
-                    Learn More <ArrowRight className="ml-2 w-4 h-4 group-hover/link:translate-x-1 transition-transform" />
+                    {service.btn} <ArrowRight className="ml-2 w-4 h-4 group-hover/link:translate-x-1 transition-transform" />
                   </Link>
                 </CardContent>
               </Card>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Before & After Section */}
+      <section className="py-24 bg-card/30 border-y border-border overflow-hidden">
+        <div className="container mx-auto px-4 max-w-6xl">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl md:text-5xl font-bold mb-4">See the Difference</h2>
+            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+              A professionally rewritten resume can completely transform your first impression.
+            </p>
+          </div>
+          
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12 relative">
+            {/* VS Badge in the middle */}
+            <div className="hidden lg:flex absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-background border border-border items-center justify-center font-bold text-muted-foreground z-20 shadow-lg">
+              VS
+            </div>
+
+            {/* Before Card */}
+            <Card className="bg-background border-red-500/20 shadow-lg relative overflow-hidden">
+              <div className="absolute top-0 left-0 w-full h-1 bg-red-500/50"></div>
+              <div className="absolute top-4 right-4 bg-red-500/10 text-red-500 text-xs font-bold px-3 py-1 rounded-full border border-red-500/20">
+                BEFORE
+              </div>
+              <CardContent className="p-8">
+                <div className="mb-8">
+                  {/* Fake Header */}
+                  <div className="w-48 h-8 bg-muted rounded mb-3 blur-[2px]"></div>
+                  <div className="w-32 h-4 bg-muted/60 rounded mb-1 blur-[1px]"></div>
+                  <div className="w-40 h-4 bg-muted/60 rounded blur-[1px]"></div>
+                </div>
+                
+                <div className="space-y-6">
+                  <div>
+                    <h4 className="font-semibold text-muted-foreground mb-3 text-sm uppercase tracking-wider">Experience</h4>
+                    <ul className="space-y-3">
+                      <li className="flex items-start gap-2 text-muted-foreground">
+                        <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-muted-foreground/50 shrink-0"></span>
+                        <span className="text-sm">Responsible for doing tasks and managing daily operations</span>
+                      </li>
+                      <li className="flex items-start gap-2 text-muted-foreground">
+                        <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-muted-foreground/50 shrink-0"></span>
+                        <span className="text-sm">Helped with team projects and organized meetings</span>
+                      </li>
+                      <li className="flex items-start gap-2 text-muted-foreground">
+                        <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-muted-foreground/50 shrink-0"></span>
+                        <span className="text-sm">Did various administrative work for the department</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div className="mt-12 flex flex-wrap gap-2">
+                  <span className="text-xs bg-red-500/10 text-red-400 px-2 py-1 rounded border border-red-500/20 flex items-center"><X className="w-3 h-3 mr-1" /> Poor formatting</span>
+                  <span className="text-xs bg-red-500/10 text-red-400 px-2 py-1 rounded border border-red-500/20 flex items-center"><X className="w-3 h-3 mr-1" /> Weak bullets</span>
+                  <span className="text-xs bg-red-500/10 text-red-400 px-2 py-1 rounded border border-red-500/20 flex items-center"><X className="w-3 h-3 mr-1" /> No ATS keywords</span>
+                  <span className="text-xs bg-red-500/10 text-red-400 px-2 py-1 rounded border border-red-500/20 flex items-center"><X className="w-3 h-3 mr-1" /> Generic summary</span>
+                </div>
+              </CardContent>
+            </Card>
+
+            {/* After Card */}
+            <Card className="bg-card border-primary/40 shadow-xl relative overflow-hidden shadow-primary/5">
+              <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-primary to-blue-400"></div>
+              <div className="absolute top-4 right-4 bg-primary/10 text-primary text-xs font-bold px-3 py-1 rounded-full border border-primary/20 flex items-center gap-1">
+                <Check className="w-3 h-3" /> ATS OPTIMIZED
+              </div>
+              <CardContent className="p-8">
+                <div className="mb-8 flex flex-col items-start border-b border-border/50 pb-6">
+                  {/* Clean Placeholder Header */}
+                  <div className="w-56 h-8 bg-foreground/80 rounded mb-3"></div>
+                  <div className="flex gap-3 w-full">
+                    <div className="w-24 h-4 bg-muted rounded"></div>
+                    <div className="w-32 h-4 bg-muted rounded"></div>
+                  </div>
+                </div>
+                
+                <div className="space-y-6">
+                  <div>
+                    <h4 className="font-bold text-foreground mb-4 text-sm uppercase tracking-wider text-primary">Professional Experience</h4>
+                    <ul className="space-y-4">
+                      <li className="flex items-start gap-3 text-foreground">
+                        <CheckCircle className="w-4 h-4 text-primary shrink-0 mt-0.5" />
+                        <span className="text-sm font-medium leading-relaxed">Increased team output by 32% through process optimization and implementing agile workflows</span>
+                      </li>
+                      <li className="flex items-start gap-3 text-foreground">
+                        <CheckCircle className="w-4 h-4 text-primary shrink-0 mt-0.5" />
+                        <span className="text-sm font-medium leading-relaxed">Led cross-functional project delivering $120K in annual savings by identifying workflow bottlenecks</span>
+                      </li>
+                      <li className="flex items-start gap-3 text-foreground">
+                        <CheckCircle className="w-4 h-4 text-primary shrink-0 mt-0.5" />
+                        <span className="text-sm font-medium leading-relaxed">Managed 5-person team, reducing onboarding time by 40% through developing new training materials</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div className="mt-10 flex flex-wrap gap-2">
+                  <span className="text-xs bg-primary/10 text-primary px-2 py-1 rounded border border-primary/20 flex items-center"><Check className="w-3 h-3 mr-1" /> Modern design</span>
+                  <span className="text-xs bg-primary/10 text-primary px-2 py-1 rounded border border-primary/20 flex items-center"><Check className="w-3 h-3 mr-1" /> Achievement bullets</span>
+                  <span className="text-xs bg-primary/10 text-primary px-2 py-1 rounded border border-primary/20 flex items-center"><Check className="w-3 h-3 mr-1" /> ATS optimized</span>
+                  <span className="text-xs bg-primary/10 text-primary px-2 py-1 rounded border border-primary/20 flex items-center"><Check className="w-3 h-3 mr-1" /> Professional branding</span>
+                </div>
+              </CardContent>
+            </Card>
+          </div>
+
+          <div className="flex justify-center">
+            <Link href="/services">
+              <Button variant="outline" size="lg" className="border-border hover:bg-secondary">
+                View Sample Resume
+              </Button>
+            </Link>
           </div>
         </div>
       </section>
@@ -174,16 +314,23 @@ export default function HomePage() {
           </div>
           
           <div className="relative">
-            <div className="hidden md:block absolute top-1/2 left-0 w-full h-0.5 bg-border -translate-y-1/2 z-0"></div>
+            {/* Animated dashed line for desktop */}
+            <div className="hidden md:block absolute top-10 left-[15%] right-[15%] h-[2px] z-0 overflow-hidden">
+              <div className="w-full h-full bg-[linear-gradient(to_right,hsl(var(--primary))_50%,transparent_50%)] bg-[length:16px_2px] animate-[pulse_3s_linear_infinite] opacity-50"></div>
+            </div>
+            
             <div className="grid grid-cols-1 md:grid-cols-3 gap-12 relative z-10">
               {[
                 { step: "01", title: "Share Your Story", desc: "Fill out our intake form with your background, target roles, and career goals." },
                 { step: "02", title: "We Craft Your Documents", desc: "Our experts build your personalized, ATS-optimized career materials." },
                 { step: "03", title: "Land More Interviews", desc: "Apply with confidence, beat the algorithms, and start getting callbacks." }
               ].map((step, i) => (
-                <div key={i} className="text-center relative">
-                  <div className="w-16 h-16 mx-auto bg-card border-2 border-primary rounded-full flex items-center justify-center text-xl font-bold text-primary mb-6 shadow-lg shadow-primary/20">
+                <div key={i} className="text-center relative group">
+                  <div className="w-20 h-20 mx-auto bg-card border-2 border-primary rounded-full flex items-center justify-center text-xl font-bold text-primary mb-6 shadow-[0_0_15px_rgba(59,130,246,0.2)] group-hover:shadow-[0_0_25px_rgba(59,130,246,0.4)] transition-shadow duration-300 relative">
                     {step.step}
+                    <div className="absolute -bottom-1 -right-1 bg-primary text-primary-foreground rounded-full p-1 shadow-sm">
+                      <Check className="w-4 h-4" />
+                    </div>
                   </div>
                   <h3 className="text-xl font-bold mb-3">{step.title}</h3>
                   <p className="text-muted-foreground">{step.desc}</p>
@@ -194,41 +341,58 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Testimonials */}
-      <section className="py-32">
-        <div className="container mx-auto px-4 max-w-7xl">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-5xl font-bold mb-4">Success Stories</h2>
-            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              Join thousands of professionals who have transformed their careers.
-            </p>
+      {/* Client Success Stories */}
+      <section className="py-32 bg-background">
+        <div className="container mx-auto px-4 max-w-5xl">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl md:text-5xl font-bold mb-4">Client Success Stories</h2>
           </div>
           
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {[
-              { quote: "The resume rewrite completely changed my job search. I went from getting zero callbacks to landing interviews at three major tech companies within a week.", name: "Sarah M.", role: "Software Engineer at a Fortune 500" },
-              { quote: "CareerPilot captured my experience perfectly. The cover letter was so specific and well-written that the hiring manager actually brought it up during my interview.", name: "David L.", role: "Marketing Director" },
-              { quote: "My LinkedIn profile views skyrocketed after they optimized it. Recruiters are now reaching out to me instead of the other way around. Worth every penny.", name: "Elena R.", role: "Product Manager" }
-            ].map((testimonial, i) => (
-              <Card key={i} className="bg-card border-border">
-                <CardContent className="p-8">
-                  <div className="flex gap-1 mb-6 text-primary">
-                    {[1,2,3,4,5].map(star => <Star key={star} className="w-5 h-5 fill-current" />)}
-                  </div>
-                  <p className="text-lg mb-8 leading-relaxed">"{testimonial.quote}"</p>
-                  <div className="flex items-center gap-4 mt-auto">
-                    <div className="w-12 h-12 rounded-full bg-secondary flex items-center justify-center text-lg font-bold text-muted-foreground border border-border">
-                      {testimonial.name.charAt(0)}
-                    </div>
-                    <div>
-                      <h4 className="font-bold">{testimonial.name}</h4>
-                      <p className="text-sm text-muted-foreground">{testimonial.role}</p>
-                    </div>
-                  </div>
-                </CardContent>
-              </Card>
-            ))}
+          <Card className="bg-card border-border overflow-hidden relative shadow-lg">
+            <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-primary/10"></div>
+            <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-primary to-transparent opacity-50"></div>
+            <CardContent className="p-16 text-center relative z-10 flex flex-col items-center">
+              <Star className="w-12 h-12 text-primary/40 mb-6" />
+              <h3 className="text-3xl font-bold mb-4">Coming Soon</h3>
+              <p className="text-xl text-muted-foreground max-w-2xl mx-auto mb-10 leading-relaxed">
+                We're currently helping our first clients land interviews. Your success story could be featured here next.
+              </p>
+              <Link href="/contact">
+                <Button size="lg" className="h-14 px-8 rounded-full text-lg hover-elevate">
+                  Become Our Next Success Story <ArrowRight className="ml-2 w-5 h-5" />
+                </Button>
+              </Link>
+            </CardContent>
+          </Card>
+        </div>
+      </section>
+
+      {/* Meet the Founder */}
+      <section className="py-24 bg-card/30 border-t border-border">
+        <div className="container mx-auto px-4 max-w-4xl">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">Meet the Founder</h2>
           </div>
+          
+          <Card className="bg-background border-border shadow-md">
+            <CardContent className="p-8 md:p-12 flex flex-col md:flex-row items-center md:items-start gap-8">
+              <div className="w-24 h-24 shrink-0 rounded-full bg-card border-2 border-primary/30 flex items-center justify-center text-3xl font-bold text-foreground shadow-[0_0_20px_rgba(59,130,246,0.15)] relative overflow-hidden">
+                <div className="absolute inset-0 bg-gradient-to-br from-primary/20 to-transparent"></div>
+                <span className="relative z-10">AH</span>
+              </div>
+              <div className="text-center md:text-left space-y-4">
+                <p className="text-lg text-foreground leading-relaxed">
+                  "CareerPilot was created with one mission: To help talented professionals stop getting ignored by applicant tracking systems and start getting interviews."
+                </p>
+                <p className="text-muted-foreground leading-relaxed">
+                  "We combine AI-powered optimization with human expertise to create resumes, cover letters, and LinkedIn profiles that represent candidates at their very best."
+                </p>
+                <p className="text-foreground font-medium italic">
+                  "Because every career deserves an opportunity."
+                </p>
+              </div>
+            </CardContent>
+          </Card>
         </div>
       </section>
 
@@ -246,7 +410,13 @@ export default function HomePage() {
               { q: "Do you tailor documents to specific job postings?", a: "Yes. In our intake process, we ask for 2-3 links to jobs you're targeting. We then analyze those postings to ensure your resume and cover letter highlight the exact skills and experiences those employers are seeking." },
               { q: "What industries do you specialize in?", a: "Our team has experience across a wide range of industries including Tech, Finance, Healthcare, Marketing, Sales, Engineering, and more. Our AI-assisted research tools allow us to quickly adapt to niche industries as well." },
               { q: "Is my information kept confidential?", a: "Absolutely. We employ strict data security measures and will never share your personal information, work history, or contact details with third parties." },
-              { q: "What makes CareerPilot different from templates?", a: "Unlike template sites where you just fill in the blanks, CareerPilot involves real strategic writing. We don't just format your existing text—we rewrite, restructure, and optimize it based on current hiring trends and ATS algorithms." }
+              { q: "What makes CareerPilot different from templates?", a: "Unlike template sites where you just fill in the blanks, CareerPilot involves real strategic writing. We don't just format your existing text—we rewrite, restructure, and optimize it based on current hiring trends and ATS algorithms." },
+              { q: "Can you rewrite my existing resume?", a: "Yes! We specialize in transforming existing resumes into ATS-optimized, achievement-focused documents that stand out to recruiters." },
+              { q: "Do you work with fresh graduates?", a: "Absolutely. We work with students, recent graduates, and experienced professionals at all career stages." },
+              { q: "Do you guarantee interviews?", a: "We guarantee professionally crafted, ATS-optimized documents. While we cannot guarantee interviews, our clients consistently report significantly more callbacks." },
+              { q: "Do you provide LinkedIn optimization?", a: "Yes — LinkedIn optimization is available as a standalone service or as part of our Career Launch Package." },
+              { q: "Can international clients order?", a: "Yes! We serve clients worldwide. All services are delivered digitally." },
+              { q: "How many revisions are included?", a: "Professional includes 1 revision, Professional Plus includes 2 revisions, and Career Launch includes unlimited revisions." }
             ].map((faq, i) => (
               <AccordionItem key={i} value={`item-${i}`} className="border-border">
                 <AccordionTrigger className="text-left text-lg font-medium hover:text-primary transition-colors py-6">{faq.q}</AccordionTrigger>
@@ -270,34 +440,11 @@ export default function HomePage() {
           </p>
           <Link href="/contact">
             <Button size="lg" className="h-16 px-10 rounded-full text-xl shadow-lg shadow-primary/25 hover-elevate">
-              Start Your Journey <Rocket className="ml-3 w-6 h-6" />
+              Launch My Career <Rocket className="ml-3 w-6 h-6" />
             </Button>
           </Link>
         </div>
       </section>
     </div>
-  );
-}
-
-function SparklesIcon(props: React.SVGProps<SVGSVGElement>) {
-  return (
-    <svg
-      {...props}
-      xmlns="http://www.w3.org/2000/svg"
-      width="24"
-      height="24"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-    >
-      <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z" />
-      <path d="M5 3v4" />
-      <path d="M19 17v4" />
-      <path d="M3 5h4" />
-      <path d="M17 19h4" />
-    </svg>
   );
 }

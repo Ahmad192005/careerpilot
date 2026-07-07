@@ -22,7 +22,7 @@ import {
   SelectValue,
 } from '@/components/ui/select';
 import { useToast } from '@/hooks/use-toast';
-import { Mail, Clock, MapPin, Send } from 'lucide-react';
+import { Mail, Clock, MapPin, Send, MessageCircle, Calendar } from 'lucide-react';
 
 const contactFormSchema = z.object({
   fullName: z.string().min(2, 'Name must be at least 2 characters'),
@@ -70,8 +70,27 @@ export default function ContactPage() {
         </div>
       </section>
 
-      <section className="py-24">
+      <section className="py-16 bg-background">
         <div className="container mx-auto px-4 max-w-6xl">
+          {/* Quick Contact Buttons */}
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-16">
+            <a href="mailto:hello@careerpilot.com" className="w-full">
+              <Button variant="outline" className="w-full h-16 text-lg border-border hover:border-primary/50 hover:bg-secondary/50">
+                <Mail className="w-5 h-5 mr-3 text-primary" /> Email Us
+              </Button>
+            </a>
+            <a href="https://wa.me/1234567890" target="_blank" rel="noreferrer" className="w-full">
+              <Button variant="outline" className="w-full h-16 text-lg border-border hover:border-primary/50 hover:bg-secondary/50">
+                <MessageCircle className="w-5 h-5 mr-3 text-primary" /> WhatsApp
+              </Button>
+            </a>
+            <a href="/contact" className="w-full">
+              <Button variant="outline" className="w-full h-16 text-lg border-border hover:border-primary/50 hover:bg-secondary/50">
+                <Calendar className="w-5 h-5 mr-3 text-primary" /> Book Free Consultation
+              </Button>
+            </a>
+          </div>
+
           <div className="grid md:grid-cols-3 gap-12">
             
             {/* Contact Info */}
@@ -118,7 +137,7 @@ export default function ContactPage() {
 
             {/* Form */}
             <div className="md:col-span-2">
-              <Card className="bg-card border-border">
+              <Card className="bg-card border-border shadow-lg">
                 <CardContent className="p-8">
                   <Form {...form}>
                     <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">

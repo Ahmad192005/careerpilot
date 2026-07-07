@@ -49,8 +49,8 @@ export function Navbar() {
                 <Link
                   key={link.name}
                   href={link.href}
-                  className={`text-sm font-medium transition-colors hover:text-primary ${
-                    location === link.href ? 'text-primary' : 'text-muted-foreground'
+                  className={`relative pb-1 text-sm font-medium transition-colors hover:text-primary after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:bg-primary after:scale-x-0 hover:after:scale-x-100 after:transition-transform after:duration-200 after:origin-left ${
+                    location === link.href ? 'text-primary after:scale-x-100' : 'text-muted-foreground'
                   }`}
                 >
                   {link.name}
@@ -58,8 +58,8 @@ export function Navbar() {
               ))}
             </div>
             <div className="h-6 w-px bg-border"></div>
-            <Link href="/services">
-              <Button className="rounded-full px-6 font-medium">Get Started</Button>
+            <Link href="/contact">
+              <Button className="rounded-full px-6 font-medium">Request a Quote</Button>
             </Link>
           </nav>
 
@@ -76,7 +76,7 @@ export function Navbar() {
 
       {/* Mobile Nav */}
       {mobileMenuOpen && (
-        <div className="md:hidden bg-background border-b border-border absolute w-full animate-in slide-in-from-top-4 duration-200">
+        <div className="md:hidden bg-background border-b border-border absolute w-full animate-in slide-in-from-top-4 duration-200 shadow-lg">
           <div className="px-4 pt-2 pb-6 space-y-1">
             {navLinks.map((link) => (
               <Link
@@ -93,8 +93,8 @@ export function Navbar() {
               </Link>
             ))}
             <div className="pt-4 px-3">
-              <Link href="/services" onClick={() => setMobileMenuOpen(false)}>
-                <Button className="w-full rounded-lg h-12 text-base">Get Started</Button>
+              <Link href="/contact" onClick={() => setMobileMenuOpen(false)}>
+                <Button className="w-full rounded-lg h-12 text-base">Request a Quote</Button>
               </Link>
             </div>
           </div>
