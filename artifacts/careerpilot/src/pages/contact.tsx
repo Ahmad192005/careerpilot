@@ -165,13 +165,17 @@ export default function ContactPage() {
                   {/* Success state */}
                   {submitStatus === 'success' ? (
                     <div className="flex flex-col items-center justify-center py-16 text-center gap-6">
-                      <div className="w-20 h-20 rounded-full bg-primary/10 border border-primary/20 flex items-center justify-center">
-                        <CheckCircle2 className="w-10 h-10 text-primary" />
+                      {/* Animated green ring + checkmark */}
+                      <div className="relative flex items-center justify-center">
+                        <div className="absolute w-24 h-24 rounded-full bg-green-500/10 animate-ping opacity-30" />
+                        <div className="w-20 h-20 rounded-full bg-green-500/15 border-2 border-green-500/40 flex items-center justify-center shadow-[0_0_30px_rgba(34,197,94,0.2)]">
+                          <CheckCircle2 className="w-10 h-10 text-green-500" />
+                        </div>
                       </div>
                       <div className="space-y-3">
                         <h3 className="text-2xl font-bold text-foreground">Message Sent!</h3>
                         <p className="text-muted-foreground text-lg max-w-sm mx-auto leading-relaxed">
-                          Thank you! Your message has been sent successfully. We'll get back to you within 24 hours.
+                          Thank you! Your message has been received successfully. Our team will get back to you within 24 hours.
                         </p>
                       </div>
                     </div>
